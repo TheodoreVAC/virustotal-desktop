@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131A28"/>
+      <stop offset="1" stop-color="#080B11"/>
+    </linearGradient>
+    <linearGradient id="vt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4FA3FF"/>
+      <stop offset="0.45" stop-color="#1C6BE8"/>
+      <stop offset="1" stop-color="#0B4DDA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0B4DDA" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#0B4DDA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dy="8"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02  0 0 0 0 0.10  0 0 0 0 0.35  0 0 0 0.55 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="10" y="10" width="492" height="492" rx="96" fill="url(#bg)" stroke="#1F4FA8" stroke-opacity="0.7" stroke-width="3"/>
+  <circle cx="256" cy="256" r="190" fill="url(#glow)"/>
+
+  <!-- Official VirusTotal logo mark (from virustotal.com/gui/images/favicon.svg) -->
+  <g filter="url(#shadow)" transform="translate(96 112) scale(3.2)">
+    <path fill="url(#vt)" fill-rule="evenodd"
+          d="M45.292 44.5 0 89h100V0H0l45.292 44.5zM90 80H22l35.987-35.2L22 9h68v71z"/>
+  </g>
+</svg>

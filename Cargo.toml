@@ -1,0 +1,27 @@
+[package]
+name = "virustotal-desktop-rs"
+version = "1.0.0"
+edition = "2021"
+description = "A polished dark-themed VirusTotal desktop client built with GPUI"
+license = "MIT"
+
+[dependencies]
+gpui-kit = "0.11.0"
+gpui = { package = "gpui-pre", version = "0.3.14" }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "multipart", "native-tls", "system-proxy", "charset", "http2"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+sha1 = "0.10"
+md-5 = "0.10"
+directories = "6"
+anyhow = "1"
+
+[build-dependencies]
+embed-resource = "3.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
